@@ -216,8 +216,8 @@
   <script src="/supabase/config.js"></script>
   <script>
     const categories=['Building & DIY','Home & Design','Fashion','Food & Drink','Beauty & Wellness','Technology','Travel & Leisure','Automotive','Education','Finance','Garden & Outdoor','Kids & Family','Pets','Entertainment','Business Services'];
-    const ELORA_DB = (() => {
-      const url=window.ELORA_SUPABASE_URL, key=window.ELORA_SUPABASE_ANON_KEY;
+    const ELORA_DB = (() => {const url=window.ELORA_SUPABASE_URL,
+key=window.ELORA_SUPABASE_PUBLISHABLE_KEY;
       if(!window.supabase || !url || !key || url.includes('PASTE_') || key.includes('PASTE_')) return null;
       return window.supabase.createClient(url,key);
     })();
