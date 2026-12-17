@@ -1,1 +1,5 @@
 
+
+window.ELORA_SUPABASE_URL = "https://rqogfkjmkmqhwjpmgpjf.supabase.co";
+
+window.ELORA_SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
