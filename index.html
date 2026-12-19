@@ -192,24 +192,24 @@
 
   <div class="modal" id="advertiserModal" role="dialog" aria-modal="true" aria-labelledby="advertiserTitle"><div class="modal-card"><div class="modal-head"><h2 id="advertiserTitle">Advertiser registration</h2><button class="close" onclick="closeModal('advertiserModal')" aria-label="Close">×</button></div><p style="color:var(--muted)">Tell us about your business and the offer you want to promote.</p>
     <form id="advertiserForm"><div class="form-grid">
-      <div class="field"><label for="adName">Contact name *</label><input id="adName" required></div><div class="field"><label for="adBusiness">Business name *</label><input id="adBusiness" required></div>
-      <div class="field"><label for="adEmail">Email *</label><input id="adEmail" type="email" required></div><div class="field"><label for="adPhone">Phone / WhatsApp</label><input id="adPhone" type="tel"></div>
+      <div class="field"><label for="adName">Contact name *</label><input id="adName" minlength="2" maxlength="120" required></div><div class="field"><label for="adBusiness">Business name *</label><input id="adBusiness" minlength="2" maxlength="160" required></div>
+      <div class="field"><label for="adEmail">Email *</label><input id="adEmail" type="email" maxlength="254" required></div><div class="field"><label for="adPhone">Phone / WhatsApp</label><input id="adPhone" type="tel"></div>
       <div class="field"><label for="adCategory">Industry</label><select id="adCategory"><option>Building & DIY</option><option>Home & Design</option><option>Fashion</option><option>Food & Drink</option><option>Beauty & Wellness</option><option>Technology</option><option>Travel & Leisure</option><option>Automotive</option><option>Education</option><option>Finance</option><option>Garden & Outdoor</option><option>Kids & Family</option><option>Pets</option><option>Entertainment</option><option>Business Services</option></select></div>
       <div class="field"><label for="adPackage">Package interest</label><select id="adPackage"><option>Starter — R149/month</option><option>Spotlight — R399/month</option><option>Big Splash — R899/month</option><option>Custom campaign</option></select></div>
-      <div class="field full"><label for="adUrl">Website / offer URL</label><input id="adUrl" type="url" placeholder="https://yourwebsite.co.za"></div>
-      <div class="field full"><label for="adOffer">What would you like to promote? *</label><textarea id="adOffer" required placeholder="Describe your special, competition or campaign"></textarea></div>
+      <div class="field full"><label for="adUrl">Website / offer URL</label><input id="adUrl" type="url" maxlength="2048" placeholder="https://yourwebsite.co.za"></div>
+      <div class="field full"><label for="adOffer">What would you like to promote? *</label><textarea id="adOffer" minlength="5" maxlength="5000" required placeholder="Describe your special, competition or campaign"></textarea></div>
     </div><div class="field full"><label><input type="checkbox" id="adConsent" required> I agree that ELORA may use these details to assess and respond to my business application. *</label></div><div class="note">Your application is submitted securely to ELORA for review. Submission does not automatically publish an offer or activate a paid package.</div><button class="btn btn-primary" type="submit">Send registration request</button><div class="success" id="adSuccess" role="status"></div></form>
   </div></div>
 
   <div class="modal" id="affiliateModal" role="dialog" aria-modal="true" aria-labelledby="affiliateTitle"><div class="modal-card"><div class="modal-head"><h2 id="affiliateTitle">Affiliate registration</h2><button class="close" onclick="closeModal('affiliateModal')" aria-label="Close">×</button></div><p style="color:var(--muted)">Register to receive a personal referral link for introducing advertisers.</p>
     <form id="affiliateForm"><div class="form-grid">
-      <div class="field"><label for="afName">Full name *</label><input id="afName" required></div><div class="field"><label for="afEmail">Email *</label><input id="afEmail" type="email" required></div>
+      <div class="field"><label for="afName">Full name *</label><input id="afName" minlength="2" maxlength="120" required></div><div class="field"><label for="afEmail">Email *</label><input id="afEmail" type="email" maxlength="254" required></div>
       <div class="field"><label for="afPhone">Phone / WhatsApp</label><input id="afPhone" type="tel"></div><div class="field"><label for="afChannel">Main promotion channel</label><select id="afChannel"><option>WhatsApp</option><option>Facebook</option><option>Instagram</option><option>TikTok</option><option>Website / Blog</option><option>In person / networking</option><option>Other</option></select></div>
     </div><div class="field full"><label><input type="checkbox" id="afConsent" required> I agree that ELORA may use these details to assess and respond to my partner application. *</label></div><div class="note">Applications are reviewed before approval. Any commission is subject to written partner terms, verified attribution and cleared advertiser payments. No earnings are guaranteed.</div><button class="btn btn-primary" type="submit">Register and create my referral link</button><div class="success" id="afSuccess" role="status"></div></form>
   </div></div>
 
   <div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle"><div class="modal-card"><div class="modal-head"><h2 id="submitTitle">Submit a promotion</h2><button class="close" onclick="closeModal('submitModal')" aria-label="Close">×</button></div><form id="promotionForm">
-    <div class="field"><label for="promoBusiness">Business / organiser *</label><input id="promoBusiness" required></div><div class="field"><label for="promoTitle">Promotion title *</label><input id="promoTitle" required></div><div class="field"><label for="promoUrl">Official offer page URL *</label><input id="promoUrl" type="url" placeholder="https://" required></div><div class="field"><label for="promoEmail">Contact email *</label><input id="promoEmail" type="email" required></div><div class="field"><label for="promoDetails">Offer details and expiry date *</label><textarea id="promoDetails" required></textarea></div><div class="field full"><label><input type="checkbox" id="promoConsent" required> I confirm I am authorised to submit this offer and agree that ELORA may use these details to review and contact me about it. *</label></div><div class="note">Submissions are not published automatically. Verify the business, offer, terms, prize details and destination URL before publishing.</div><button class="btn btn-primary" type="submit">Submit for review</button><div class="success" id="promoSuccess" role="status"></div>
+    <div class="field"><label for="promoBusiness">Business / organiser *</label><input id="promoBusiness" minlength="2" maxlength="160" required></div><div class="field"><label for="promoTitle">Promotion title *</label><input id="promoTitle" minlength="3" maxlength="180" required></div><div class="field"><label for="promoUrl">Official offer page URL *</label><input id="promoUrl" type="url" maxlength="2048" placeholder="https://" required></div><div class="field"><label for="promoEmail">Contact email *</label><input id="promoEmail" type="email" maxlength="254" required></div><div class="field"><label for="promoDetails">Offer details and expiry date *</label><textarea id="promoDetails" minlength="5" maxlength="5000" required></textarea></div><div class="field full"><label><input type="checkbox" id="promoConsent" required> I confirm I am authorised to submit this offer and agree that ELORA may use these details to review and contact me about it. *</label></div><div class="note">Submissions are not published automatically. Verify the business, offer, terms, prize details and destination URL before publishing.</div><button class="btn btn-primary" type="submit">Submit for review</button><div class="success" id="promoSuccess" role="status"></div>
   </form></div></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -222,7 +222,9 @@ key=window.ELORA_SUPABASE_PUBLISHABLE_KEY;
       return window.supabase.createClient(url,key);
     })();
     function showFormMessage(id,message,isError=false){const el=document.getElementById(id);el.textContent=message;el.classList.add('show');el.style.color=isError?'#a22':'#087b62';}
-    function makeReferralCode(){return 'EL'+Array.from(crypto.getRandomValues(new Uint8Array(5)),b=>'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'[b%36]).join('');}
+    function isValidEmail(value){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)&&value.length<=254;}
+    function isValidHttpsUrl(value){try{const url=new URL(value);return url.protocol==='https:'&&url.hostname.length>0;}catch{return false;}}
+    function makeReferralCode(){return 'EL'+Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'[b%36]).join('');}
     async function submitToElora(table,payload){
       if(!ELORA_DB) throw new Error('The Elora database is not connected yet. Please try again after the site administrator completes setup.');
       const {error}=await ELORA_DB.from(table).insert(payload);
@@ -409,7 +411,13 @@ key=window.ELORA_SUPABASE_PUBLISHABLE_KEY;
       if(btn.disabled)return;
       document.getElementById('adSuccess').classList.remove('show');
       btn.disabled=true;btn.textContent='Submitting…';
-      const obj={contact_name:document.getElementById('adName').value.trim(),business_name:document.getElementById('adBusiness').value.trim(),email:document.getElementById('adEmail').value.trim(),phone:document.getElementById('adPhone').value.trim(),industry:document.getElementById('adCategory').value,package_interest:document.getElementById('adPackage').value,website_url:document.getElementById('adUrl').value.trim()||null,promotion_details:document.getElementById('adOffer').value.trim(),consent_given:true,consent_at:new Date().toISOString()};
+      const obj={contact_name:document.getElementById('adName').value.trim(),business_name:document.getElementById('adBusiness').value.trim(),email:document.getElementById('adEmail').value.trim(),phone:document.getElementById('adPhone').value.trim()||null,industry:document.getElementById('adCategory').value||null,package_interest:document.getElementById('adPackage').value||null,website_url:document.getElementById('adUrl').value.trim()||null,promotion_details:document.getElementById('adOffer').value.trim(),consent_given:document.getElementById('adConsent').checked,consent_at:new Date().toISOString()};
+      if(obj.contact_name.length<2||obj.contact_name.length>120){showFormMessage('adSuccess','Contact name must contain between 2 and 120 characters.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
+      if(obj.business_name.length<2||obj.business_name.length>160){showFormMessage('adSuccess','Business name must contain between 2 and 160 characters.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
+      if(!isValidEmail(obj.email)){showFormMessage('adSuccess','Enter a valid email address.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
+      if(obj.website_url&&!isValidHttpsUrl(obj.website_url)){showFormMessage('adSuccess','Website / offer URL must be a valid HTTPS URL.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
+      if(obj.promotion_details.length<5||obj.promotion_details.length>5000){showFormMessage('adSuccess','Promotion details must contain between 5 and 5000 characters.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
+      if(!obj.consent_given){showFormMessage('adSuccess','Consent is required before submission.',true);btn.disabled=false;btn.textContent='Send registration request';return;}
       try{await submitToElora('advertiser_applications',obj);showFormMessage('adSuccess','Thank you. Your advertiser application has been received by ELORA and is awaiting review.');e.target.reset();}
       catch(err){console.error(err);showFormMessage('adSuccess',err.message||'We could not submit your application. Please try again later.',true);}
       finally{btn.disabled=false;btn.textContent='Send registration request';}
@@ -429,9 +437,29 @@ key=window.ELORA_SUPABASE_PUBLISHABLE_KEY;
       document.getElementById('afSuccess').classList.remove('show');
       btn.disabled=true;btn.textContent='Registering…';
       const name=document.getElementById('afName').value.trim(),email=document.getElementById('afEmail').value.trim();
-      const code=makeReferralCode(),link=location.origin+location.pathname+'?ref='+code;
-      const obj={full_name:name,email,phone:document.getElementById('afPhone').value.trim(),promotion_channel:document.getElementById('afChannel').value,referral_code:code,referral_url:link,consent_given:true,consent_at:new Date().toISOString()};
-      try{await submitToElora('elora_partners',obj);const s=document.getElementById('afSuccess');s.innerHTML='Your application has been received. Your proposed referral link is shown below; it becomes active after ELORA approves your application.<br><input style="width:100%;padding:10px;border:1px solid #cde8ed;border-radius:10px;margin:8px 0" readonly value="'+link+'"><button type="button" class="btn btn-sun" onclick="copyReferralLink(this, '+JSON.stringify(link)+')">Copy referral link</button>';s.classList.add('show');e.target.reset();}
+      if(name.length<2||name.length>120){showFormMessage('afSuccess','Full name must contain between 2 and 120 characters.',true);btn.disabled=false;btn.textContent='Register and create my referral link';return;}
+      if(!isValidEmail(email)){showFormMessage('afSuccess','Enter a valid email address.',true);btn.disabled=false;btn.textContent='Register and create my referral link';return;}
+      if(!document.getElementById('afConsent').checked){showFormMessage('afSuccess','Consent is required before registration.',true);btn.disabled=false;btn.textContent='Register and create my referral link';return;}
+      let code,link;
+      try{
+        for(let attempt=0;attempt<5;attempt++){
+          code=makeReferralCode();
+          link=location.origin+location.pathname+'?ref='+code;
+          const obj={full_name:name,email,phone:document.getElementById('afPhone').value.trim()||null,promotion_channel:document.getElementById('afChannel').value||null,referral_code:code,referral_url:link,consent_given:true,consent_at:new Date().toISOString()};
+          try{
+            await submitToElora('elora_partners',obj);
+            const s=document.getElementById('afSuccess');
+            s.innerHTML='Your application has been received. Your proposed referral link is shown below; it becomes active after ELORA approves your application.<br><input style="width:100%;padding:10px;border:1px solid #cde8ed;border-radius:10px;margin:8px 0" readonly value="'+link+'"><button type="button" class="btn btn-sun" onclick="copyReferralLink(this, '+JSON.stringify(link)+')">Copy referral link</button>';
+            s.classList.add('show');
+            e.target.reset();
+            return;
+          }catch(err){
+            if(err&&err.code==='23505'&&attempt<4)continue;
+            throw err;
+          }
+        }
+        throw new Error('We could not create a unique referral code. Please try again.');
+      }
       catch(err){console.error(err);showFormMessage('afSuccess',err.message||'We could not submit your application. Please try again later.',true);}
       finally{btn.disabled=false;btn.textContent='Register and create my referral link';}
     });
@@ -442,7 +470,13 @@ key=window.ELORA_SUPABASE_PUBLISHABLE_KEY;
       if(btn.disabled)return;
       document.getElementById('promoSuccess').classList.remove('show');
       btn.disabled=true;btn.textContent='Submitting…';
-      const obj={business_name:document.getElementById('promoBusiness').value.trim(),promotion_title:document.getElementById('promoTitle').value.trim(),official_url:document.getElementById('promoUrl').value.trim(),contact_email:document.getElementById('promoEmail').value.trim(),offer_details:document.getElementById('promoDetails').value.trim(),consent_given:true,consent_at:new Date().toISOString()};
+      const obj={business_name:document.getElementById('promoBusiness').value.trim(),promotion_title:document.getElementById('promoTitle').value.trim(),official_url:document.getElementById('promoUrl').value.trim(),contact_email:document.getElementById('promoEmail').value.trim(),offer_details:document.getElementById('promoDetails').value.trim(),consent_given:document.getElementById('promoConsent').checked,consent_at:new Date().toISOString()};
+      if(obj.business_name.length<2||obj.business_name.length>160){showFormMessage('promoSuccess','Business / organiser name must contain between 2 and 160 characters.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
+      if(obj.promotion_title.length<3||obj.promotion_title.length>180){showFormMessage('promoSuccess','Promotion title must contain between 3 and 180 characters.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
+      if(!isValidHttpsUrl(obj.official_url)){showFormMessage('promoSuccess','Official offer page URL must be a valid HTTPS URL.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
+      if(!isValidEmail(obj.contact_email)){showFormMessage('promoSuccess','Enter a valid contact email address.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
+      if(obj.offer_details.length<5||obj.offer_details.length>5000){showFormMessage('promoSuccess','Offer details must contain between 5 and 5000 characters.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
+      if(!obj.consent_given){showFormMessage('promoSuccess','Authorisation and consent are required before submission.',true);btn.disabled=false;btn.textContent='Submit for review';return;}
       try{await submitToElora('promotion_submissions',obj);showFormMessage('promoSuccess','Thank you. Your promotion has been received and will be checked before publication.');e.target.reset();}
       catch(err){console.error(err);showFormMessage('promoSuccess',err.message||'We could not submit your promotion. Please try again later.',true);}
       finally{btn.disabled=false;btn.textContent='Submit for review';}
